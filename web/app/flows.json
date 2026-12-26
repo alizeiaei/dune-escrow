@@ -1,0 +1,272 @@
+{
+  "ready": {
+    "stage": 0,
+    "held": 0,
+    "seller": 0,
+    "buyer": 0,
+    "time": 2000000000,
+    "deadline": 0,
+    "hash": null
+  },
+  "funded": {
+    "stage": 1,
+    "held": 2400,
+    "seller": 0,
+    "buyer": 0,
+    "time": 2000000000,
+    "deadline": 2000604800,
+    "hash": null
+  },
+  "late": {
+    "stage": 4,
+    "held": 0,
+    "seller": 0,
+    "buyer": 2400,
+    "time": 2000604800,
+    "deadline": 0,
+    "hash": null
+  },
+  "refund": {
+    "stage": 4,
+    "held": 0,
+    "seller": 0,
+    "buyer": 2400,
+    "time": 2000086400,
+    "deadline": 0,
+    "hash": null
+  },
+  "submitted": {
+    "stage": 2,
+    "held": 2400,
+    "seller": 0,
+    "buyer": 0,
+    "time": 2000172800,
+    "deadline": 2000432000,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "silent": {
+    "stage": 4,
+    "held": 0,
+    "seller": 2400,
+    "buyer": 0,
+    "time": 2000432000,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "approved": {
+    "stage": 4,
+    "held": 0,
+    "seller": 2400,
+    "buyer": 0,
+    "time": 2000259200,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "disputed": {
+    "stage": 3,
+    "held": 2400,
+    "seller": 0,
+    "buyer": 0,
+    "time": 2000259200,
+    "deadline": 2000691200,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "split": {
+    "stage": 4,
+    "held": 0,
+    "seller": 1200,
+    "buyer": 1200,
+    "time": 2000691200,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award0": {
+    "stage": 4,
+    "held": 0,
+    "seller": 0,
+    "buyer": 2400,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award5": {
+    "stage": 4,
+    "held": 0,
+    "seller": 120,
+    "buyer": 2280,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award10": {
+    "stage": 4,
+    "held": 0,
+    "seller": 240,
+    "buyer": 2160,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award15": {
+    "stage": 4,
+    "held": 0,
+    "seller": 360,
+    "buyer": 2040,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award20": {
+    "stage": 4,
+    "held": 0,
+    "seller": 480,
+    "buyer": 1920,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award25": {
+    "stage": 4,
+    "held": 0,
+    "seller": 600,
+    "buyer": 1800,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award30": {
+    "stage": 4,
+    "held": 0,
+    "seller": 720,
+    "buyer": 1680,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award35": {
+    "stage": 4,
+    "held": 0,
+    "seller": 840,
+    "buyer": 1560,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award40": {
+    "stage": 4,
+    "held": 0,
+    "seller": 960,
+    "buyer": 1440,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award45": {
+    "stage": 4,
+    "held": 0,
+    "seller": 1080,
+    "buyer": 1320,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award50": {
+    "stage": 4,
+    "held": 0,
+    "seller": 1200,
+    "buyer": 1200,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award55": {
+    "stage": 4,
+    "held": 0,
+    "seller": 1320,
+    "buyer": 1080,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award60": {
+    "stage": 4,
+    "held": 0,
+    "seller": 1440,
+    "buyer": 960,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award65": {
+    "stage": 4,
+    "held": 0,
+    "seller": 1560,
+    "buyer": 840,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award70": {
+    "stage": 4,
+    "held": 0,
+    "seller": 1680,
+    "buyer": 720,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award75": {
+    "stage": 4,
+    "held": 0,
+    "seller": 1800,
+    "buyer": 600,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award80": {
+    "stage": 4,
+    "held": 0,
+    "seller": 1920,
+    "buyer": 480,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award85": {
+    "stage": 4,
+    "held": 0,
+    "seller": 2040,
+    "buyer": 360,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award90": {
+    "stage": 4,
+    "held": 0,
+    "seller": 2160,
+    "buyer": 240,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award95": {
+    "stage": 4,
+    "held": 0,
+    "seller": 2280,
+    "buyer": 120,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  },
+  "award100": {
+    "stage": 4,
+    "held": 0,
+    "seller": 2400,
+    "buyer": 0,
+    "time": 2000345600,
+    "deadline": 0,
+    "hash": "0x7e839418f55fb32a722fe08483a6cfda4bac4d96f42c156c85155813ec9e545f"
+  }
+}

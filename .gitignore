@@ -1,0 +1,12 @@
+node_modules/
+cache/
+out/
+broadcast/
+.env
+.env.*
+.DS_Store
+.tools/
+web/.next/
+web/out/
+*.log
+web/app/.standalone-entry.js

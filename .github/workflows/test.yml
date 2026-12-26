@@ -1,0 +1,22 @@
+name: Contract and demo
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.11.0
+      - run: forge build
+      - run: forge test -vv
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: node script/export-demo.mjs --check
+      - run: npm ci && npm test && npm run build && npm run demo
+        working-directory: web
