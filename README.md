@@ -1,12 +1,25 @@
 # Dune Escrow
 
-A client and a freelancer agree on one fixed-price job. The client deposits an ERC-20 payment, the freelancer submits a delivery hash, and the client reviews the work. An independent arbiter can divide a disputed payment.
+Dune Escrow is a Solidity contract for fixed-price freelance work. The client deposits an ERC-20 payment, the freelancer submits a delivery hash, and the client reviews the work. An independent arbiter can divide a disputed payment.
 
-[راهنمای فارسی](START-FA.md) · [Contract](src/DuneEscrow.sol) · [Test scenarios](test/DuneEscrow.t.sol) · [Interactive demo](web/app/page.jsx)
+**[Download the offline demo](https://github.com/alizeiaei/dune-escrow/raw/refs/heads/main/demo/Dune-Escrow.html)** · [Test workflow](https://github.com/alizeiaei/dune-escrow/actions/workflows/test.yml)
+
+[راهنمای فارسی](START-FA.md) · [Contract](src/DuneEscrow.sol) · [Test scenarios](test/DuneEscrow.t.sol) · [Next.js source](web/app/page.jsx)
 
 ## Try a sample job
 
-The example uses a local copy of [DUNE](https://github.com/alizeiaei/dune-erc20) and a 2,400 DUNE brand identity commission. Use Node.js 24 and npm for the demo.
+The example uses a local copy of [DUNE](https://github.com/alizeiaei/dune-erc20) and a 2,400 DUNE brand identity commission. Download the HTML file above and open it locally in a browser. The demo starts just after the client funds the job. It uses simulated tokens and requires no wallet.
+
+1. Choose **Submit work** and then **Release funds**. The freelancer receives all 2,400 DUNE.
+2. Choose **Reset** and **Fund escrow** to replay the client's deposit.
+3. Choose **Submit work** and **Open dispute**. Set the freelancer's share to 75% and settle. The freelancer gets 1,800 DUNE and the client recovers 600.
+4. Try **Skip to deadline & settle** in each active phase. This advances the example clock and executes the timeout settlement together.
+
+The interface switches roles and replays 30 snapshots recorded in [Foundry](test/Demo.t.sol). Each snapshot holds the contract state, token balance, payouts, timestamps and delivery digest. The browser never connects to a wallet or sends a transaction. The HTML build uses the same component and stylesheet as Next.js. The bundler uses the pinned Next.js toolchain, so test both builds when upgrading Next.
+
+## Build the demo from source
+
+Use Node.js 24 and npm. Run these commands from the repository root.
 
 ```sh
 cd web
@@ -16,12 +29,7 @@ npm run demo
 
 Open `web/out/Dune-Escrow.html` in a browser. The file works offline. For development, run `npm run dev` from `web/` and open [localhost](http://127.0.0.1:3000). Use `npm run build` for the production Next.js build.
 
-1. Choose **Submit work** and then **Release funds**. The freelancer receives all 2,400 DUNE.
-2. Choose **Reset** and **Fund escrow** to replay the client's deposit.
-3. Choose **Submit work** and **Open dispute**. Set the freelancer's share to 75% and settle. The freelancer gets 1,800 DUNE and the client recovers 600.
-4. Try **Skip to deadline & settle** in each active phase. This advances the example clock and executes the timeout settlement together.
-
-The interface switches roles and replays 30 snapshots recorded in [Foundry](test/Demo.t.sol). Each snapshot holds the contract state, token balance, payouts, timestamps and delivery digest. The browser never connects to a wallet or sends a transaction. The HTML build uses the same component and stylesheet as Next.js. The bundler uses the pinned Next.js toolchain, so test both builds when upgrading Next.
+After changing the interface or snapshots, copy the rebuilt HTML from `web/out/` to `demo/` before publishing.
 
 ## Contract rules
 
@@ -51,7 +59,7 @@ npm run build
 npm run demo
 ```
 
-The Solidity tests exercise permissions, exact deadlines, rollback after failed transfers, double settlement and payout conservation. Two fuzz tests run 256 cases each. To update the checked-in snapshots after a contract change, run `node script/export-demo.mjs` from the root, inspect the diff and rerun the checks. The wrapper prefers ignored local Forge and solc binaries when both are available.
+The suite includes 20 Foundry tests and 4 JavaScript tests of the demo state model. The Solidity tests exercise permissions, exact deadlines, rollback after failed transfers, double settlement and payout conservation. Two fuzz tests run 256 cases each. To update the checked-in snapshots after a contract change, run `node script/export-demo.mjs` from the root, inspect the diff and rerun the checks. The wrapper prefers ignored local Forge and solc binaries when both are available.
 
 ## Trust assumptions and limitations
 
