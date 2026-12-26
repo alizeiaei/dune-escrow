@@ -1,0 +1,3 @@
+demo/Dune-Escrow.html linguist-generated=true
+web/app/flows.json linguist-generated=true
+lib/openzeppelin-contracts/** linguist-vendored=true
